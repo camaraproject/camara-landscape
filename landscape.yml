@@ -896,6 +896,12 @@ landscape:
             second_path:
               - Planning / Research Partners
           - item:
+            name: IDT Global
+            homepage_url: https://idtglobal.com/
+            logo: idt_global_black.svg
+            second_path:
+              - Operation / Hyperscalers, CPaaS Providers, Aggregators
+          - item:
             name: IEEE 5G6G Testbed
             homepage_url: https://testbed.ieee.org/
             logo: IEEE5G6GTestbed.svg
