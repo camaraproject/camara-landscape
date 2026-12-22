@@ -952,6 +952,13 @@ landscape:
             second_path:
               - Solution Provider / Network Capability Solution Providers
           - item:
+            name: Instarea
+            homepage_url: https://instarea.com
+            description: Instarea is a software company from Bratislava, Slovakia, building software products for mobile operators and banks since 2008. For operators, instarea builds the operator-side interfaces that connect internal network and subscriber systems to CAMARA APIs (Number Verification, SIM Swap, KYC Match and KYC Fill-in).
+            logo: instarea.svg
+            second_path:
+              - Solution Provider / Network Capability Solution Providers
+          - item:
             name: Intel
             homepage_url: https://www.intel.com/
             logo: intel.svg
