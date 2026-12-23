@@ -902,6 +902,8 @@ landscape:
             description: IDT global is an international wholesale carrier providing voice, messaging and managed communication services to mobile operators, enterprises and digital service providers. Its Phone Number Verification service confirms users silently at SIM and network level using the GSMA TS.43 standard, with no SMS codes. IDT global is part of IDT Corporation (NYSE: IDT), a global provider of fintech and communications solutions.
             second_path:
               - Operation / Hyperscalers, CPaaS Providers, Aggregators
+            extra:
+              linkedin_url: https://www.linkedin.com/showcase/idtglobal
           - item:
             name: IEEE 5G6G Testbed
             homepage_url: https://testbed.ieee.org/
