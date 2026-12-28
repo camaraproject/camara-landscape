@@ -469,6 +469,13 @@ landscape:
             second_path:
               - Integration / System Integrators
           - item:
+            name: AlarisLabs
+            homepage_url: https://alarislabs.com/
+            logo: AlarisLabs.svg
+            description: Telecommunications software development company
+            second_path:
+              - Solution Provider / Network Capability Solution Providers
+          - item:
             name: Aleph Zero Foundation
             homepage_url: https://alephzero.org/
             logo: aleph_zero_foundation.svg
