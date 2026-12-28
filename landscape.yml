@@ -1453,6 +1453,13 @@ landscape:
             second_path:
               - Operation / API Customers
           - item:
+            name: Sevnlabs.ai
+            homepage_url: https://sevnlabs.ai
+            logo: sevnlabs.svg
+            description: AI-native data infrastructure for global telecom
+            second_path:
+              - Operation / API Customers
+          - item:
             name: Simptel
             homepage_url: https://www.siptel.com.sg/
             logo: simptel.svg
