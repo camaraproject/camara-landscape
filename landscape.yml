@@ -897,6 +897,13 @@ landscape:
             second_path:
               - Solution Provider / Network Capability Solution Providers
           - item:
+            name: IC Mobile
+            homepage_url: https://www.icgroupinc.com/ic-mobile-home
+            logo: icmobile.svg
+            description: IC Mobile is a division of IC Group, a publicly traded company, and an established Canadian Tier 1 SMS/MMS aggregator (along with other services provided such as TFN, 10DLC, RBM, ABM, WFB), provider with over 20 years of industry experience.
+            second_path:
+              - Operation / Hyperscalers, CPaaS Providers, Aggregators
+          - item:
             name: ICCS
             homepage_url: https://i-sense.iccs.gr/
             logo: iccs.svg
