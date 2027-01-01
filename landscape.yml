@@ -247,7 +247,7 @@ landscape:
             name: HAYO TELECOM
             homepage_url: https://hayo.net/
             logo: hayo_telecom.svg
-            description: Hayo is a global digital service provider that combines networking, technologies and digital solutions to deliver on-the-ground innovation. IoT & AI, Voice & Messaging, CPaaS & CCaaS, Security, National Mobile Registries and Digital Convergence Hubs
+            description: hayo develops and operates critical digital infrastructure for governments, delivering sovereign platforms, secure connectivity and digital transformation.
             second_path:
               - Operation / Hyperscalers, CPaaS Providers, Aggregators
           - item:
@@ -291,6 +291,11 @@ landscape:
       - subcategory:
         name: Associate
         items:
+          - item:
+            name: ETIS - The Global IT Association for Telecommunications
+            homepage_url: https://etis.org/
+            logo: etis_the_global_it_association_for_telecommunications.svg
+            description: Founded in 1991, ETIS is a membership-based organization that brings together major telecommunications providers in Europe to share knowledge on key ICT issues. ETIS enables members to improve business performance through information exchange, working ...
           - item:
             name: Indian Institute of Technology Bombay
             homepage_url: https://iitb.ac.in/
